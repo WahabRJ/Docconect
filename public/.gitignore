@@ -1,0 +1,26 @@
+# Node modules
+/node_modules
+
+# Laravel vendor
+/vendor
+
+# Environment files
+.env
+.env.local
+.env.*.backup
+
+# Build folders
+/public/hot
+/public/storage
+/storage/*.key
+/storage/logs
+/storage/framework
+/bootstrap/cache
+
+# Vite / React build
+/dist
+/build
+
+# OS files
+.DS_Store
+Thumbs.db
